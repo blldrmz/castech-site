@@ -3,7 +3,7 @@ import { pageMeta } from "@/lib/seo";
 import { AccessoriesView } from "@/views/SimpleViews";
 
 export const metadata = pageMeta(
-  "Casino Accessories & Supplies | Chips, Cards, Layouts",
+  "Casino Accessories: Chips, Cards & Layouts",
   "Casino accessories and supplies: chips, playing cards, dealer accessories, layouts, chip trays and floor supplies, delivered to your casino by CasTech EQ.",
   "/accessories/",
 );

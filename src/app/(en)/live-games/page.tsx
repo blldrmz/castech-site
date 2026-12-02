@@ -3,8 +3,8 @@ import { pageMeta } from "@/lib/seo";
 import { LiveGamesView } from "@/views/SimpleViews";
 
 export const metadata = pageMeta(
-  "Casino Gaming Tables | Roulette, Blackjack, Poker & Baccarat",
-  "Casino gaming tables for roulette, blackjack, poker and baccarat, plus roulette wheels, layouts, chips, casino chairs, table hardware and refurbished shufflers.",
+  "Casino Tables: Roulette, Blackjack, Poker",
+  "Casino gaming tables for roulette, blackjack, poker and baccarat, plus roulette wheels, layouts, chips, chairs and refurbished shufflers.",
   "/live-games/",
 );
 

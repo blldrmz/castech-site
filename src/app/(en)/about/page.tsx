@@ -3,7 +3,7 @@ import { pageMeta } from "@/lib/seo";
 import { AboutView } from "@/views/AboutView";
 
 export const metadata = pageMeta(
-  "About CasTech EQ | 22 Years of International Casino Experience",
+  "About Us: 22 Years of Casino Experience",
   "CasTech EQ, a brand of Virexa AI Technologies s.r.o.: 22 years of casino setup experience, own-production LED jackpot screens, used slots and shufflers.",
   "/about/",
 );
