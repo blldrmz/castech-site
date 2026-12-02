@@ -15,7 +15,7 @@ export async function generateMetadata({ params }: LocaleParams) {
   const { locale } = await resolve(params);
   return pageMeta(
     "Realizace: jackpotové obrazovky v kasinech",
-    "Fotografie a videa jackpotových displejů CasTech EQ z kasin: čtyřstranné kostky, široké obrazovky nad řadou automatů, úzké LED sloupky a bezdrátové nabíjení u herních stolů.",
+    "Fotografie a videa jackpotových obrazovek CasTech EQ v kasinech: čtyřstranné kostky, široké obrazovky nad automaty a úzké LED sloupky.",
     "/installations/",
     locale,
   );

@@ -3,8 +3,8 @@ import { pageMeta } from "@/lib/seo";
 import { TableSignsView } from "@/views/SimpleViews";
 
 export const metadata = pageMeta(
-  "Casino Table Signs | Double-Sided Table Limit Signs",
-  "Double-sided casino table limit signs designed and assembled by CasTech EQ, with optional video or live video. 11 to 21 inch screens or any size on request.",
+  "Casino Table Limit Signs, Double-Sided",
+  "Double-sided casino table limit signs designed and assembled by CasTech EQ, with optional video. 11 to 21 inch screens or any size on request.",
   "/table-signs/",
 );
 

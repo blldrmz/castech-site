@@ -4,8 +4,8 @@ import { pageMeta } from "@/lib/seo";
 import { PREFIXED } from "@/lib/i18n";
 
 export const metadata = pageMeta(
-  "Casino Equipment Supplier | Slot Machines, Gaming Tables, Chips & Jackpot Screens",
-  "Casino equipment supplier based in Prague and Batumi. New gaming tables, chairs, chips, layouts and accessories, plus used slot machines, refurbished shufflers and custom LED jackpot screens.",
+  "Casino Equipment Supplier & Jackpot Screens",
+  "Casino equipment supplier in Prague and Batumi: new gaming tables, chairs, chips and layouts, used slot machines and custom LED jackpot screens.",
   "/",
 );
 

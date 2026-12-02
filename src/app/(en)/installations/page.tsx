@@ -3,7 +3,7 @@ import { pageMeta } from "@/lib/seo";
 import { InstallationsView } from "@/views/InstallationsView";
 
 export const metadata = pageMeta(
-  "Installations: jackpot screens on real casino floors",
+  "Jackpot Screen Installations in Casinos",
   "Photographs and site videos of CasTech EQ jackpot displays, cube and wide bank screens, slim LED pillars and wireless table charging installed in casinos.",
   "/installations/",
 );

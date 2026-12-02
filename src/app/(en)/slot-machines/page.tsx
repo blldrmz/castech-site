@@ -3,8 +3,8 @@ import { pageMeta } from "@/lib/seo";
 import { SlotMachinesView } from "@/views/SimpleViews";
 
 export const metadata = pageMeta(
-  "Used Slot Machines for Sale | EGT, Novomatic, Apex & More",
-  "Used slot machines for sale from EGT, Novomatic, Apex and other leading manufacturers. Condition, configuration and availability confirmed before sale, with shipping and setup support.",
+  "Used Slot Machines for Sale | EGT, Novomatic",
+  "Used slot machines from EGT, Novomatic, Apex and other makers. Condition and configuration confirmed before sale, with shipping and setup support.",
   "/slot-machines/",
 );
 
