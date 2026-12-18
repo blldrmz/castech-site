@@ -12,5 +12,5 @@ export async function generateMetadata({ params }: LocaleParams) {
 
 export default async function Page({ params }: LocaleParams) {
   const { locale, pack } = await resolve(params);
-  return <SlotMachinesView hero={pack.slots.hero} cta={pack.slots.cta} locale={locale} />;
+  return <SlotMachinesView hero={pack.slots.hero} cta={pack.slots.cta} guide={pack.slots.guide} locale={locale} />;
 }

@@ -7,17 +7,24 @@ import { PageHero } from "@/components/PageHero";
 import { SectionCta } from "@/components/SectionCta";
 import { SiteShell } from "@/components/SiteShell";
 import type { LiveGameGroup } from "@/content/liveGames";
+import type { SlotGuideLink } from "@/content/slotGuide";
 import { href, type Locale } from "@/lib/i18n";
 import Link from "next/link";
 
 type Hero = { readonly eyebrow: string; readonly title: string; readonly lead: string };
 type Cta = { title: string; text: string };
 
-export function SlotMachinesView({ hero, cta, locale = "en" }: { hero: Hero; cta: Cta; locale?: Locale }) {
+export function SlotMachinesView({ hero, cta, guide, locale = "en" }: { hero: Hero; cta: Cta; guide: SlotGuideLink; locale?: Locale }) {
   return (
     <SiteShell locale={locale}>
       <PageHero id="top" eyebrow={hero.eyebrow} title={hero.title} lead={hero.lead} locale={locale} />
       <InventoryCatalog locale={locale} />
+      <div className="bg-ink">
+        <p className="castech-container castech-body pb-16 text-zinc-300">
+          {guide.pre}{" "}
+          <Link href={href(locale, "/used-slot-machines-guide")} className="text-gold underline-offset-4 hover:underline">{guide.label}</Link>.
+        </p>
+      </div>
       <SectionCta title={cta.title} text={cta.text} locale={locale} />
     </SiteShell>
   );

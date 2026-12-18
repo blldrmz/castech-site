@@ -12,6 +12,7 @@ export const LOCALIZED_PATHS = [
   "/",
   "/jackpot-screens/",
   "/slot-machines/",
+  "/used-slot-machines-guide/",
   "/live-games/",
   "/table-signs/",
   "/accessories/",
