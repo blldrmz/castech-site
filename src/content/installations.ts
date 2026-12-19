@@ -112,17 +112,15 @@ export const installationStories: readonly InstallationStory[] = [
   {
     id: "any-content",
     tag: "Jackpot or any content",
-    title: "Jackpots, roulette results or a live match.",
+    title: "Jackpots or a live match.",
     lead:
-      "The screens are not limited to jackpot values. Connected to a roulette system they show results and statistics; in a lounge they can show a live sports broadcast.",
+      "The screens are not limited to jackpot values. In a lounge they can show a live sports broadcast.",
     points: [
-      { label: "Roulette", text: "Result and statistics display next to an electronic roulette with its own jackpot." },
       { label: "Lounge", text: "A large screen above a slot lounge showing a live sports broadcast." },
       { label: "Your choice", text: "Content is set by the venue and can be changed at any time." },
     ],
     media: [
       img("/images/hero/tv-wall.webp", 1181, 912, "Large screen in a slot lounge showing a live sports broadcast", undefined, true),
-      img("roulette-01", 999, 720, "Roulette results and jackpot display on the gaming floor"),
     ],
   },
   {

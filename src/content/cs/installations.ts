@@ -62,14 +62,13 @@ const cs: Record<string, StoryText> = {
   },
   "any-content": {
     tag: "Jackpot nebo jiný obsah",
-    title: "Jackpoty, výsledky rulety nebo živý zápas.",
-    lead: "Obrazovky nejsou omezené jen na hodnoty jackpotu. Po připojení k ruletě zobrazují výsledky a statistiky, v loungi mohou vysílat živý sportovní přenos.",
+    title: "Jackpoty nebo živý zápas.",
+    lead: "Obrazovky nejsou omezené jen na hodnoty jackpotu. V loungi mohou vysílat živý sportovní přenos.",
     points: [
-      { label: "Ruleta", text: "Displej výsledků a statistik u elektronické rulety s vlastním jackpotem." },
       { label: "Lounge", text: "Velká obrazovka nad slot loungem s živým sportovním přenosem." },
       { label: "Podle vás", text: "Obsah určuje provozovna a lze ho kdykoli změnit." },
     ],
-    captions: ["Velká obrazovka ve slot loungi se živým sportovním přenosem", "Výsledky rulety a jackpot na herním sále"],
+    captions: ["Velká obrazovka ve slot loungi se živým sportovním přenosem"],
   },
   "slim-pillars": {
     tag: "Úzké LED sloupky",

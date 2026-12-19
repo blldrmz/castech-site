@@ -27,7 +27,7 @@ const pages: SearchEntry[] = [
   { title: "Used slot machines", detail: "Pre-owned slot machines, upright, slant top, multigame, electronic roulette", type: "Page", href: "/slot-machines/" },
   { title: "Guide to buying used slot machines", detail: "Cabinet types, what to check before you buy, brands, TITO, approvals, shipping", type: "Guide", href: "/used-slot-machines-guide/" },
   { title: "Live table equipment", detail: "Roulette, blackjack, baccarat, poker, craps, shufflers, chips, seating", type: "Page", href: "/live-games/" },
-  { title: "Table limit signs", detail: "Double-sided table limit signs with optional video, 11 to 21 inch or custom size, designed and assembled by CasTech EQ", type: "Page", href: "/table-signs/" },
+  { title: "Table limit signs", detail: "Double-sided table limit signs with optional video, 11 to 21 inch or custom size, own production by CasTech EQ", type: "Page", href: "/table-signs/" },
   { title: "Casino floor accessories", detail: "TITO, service carts, key control, signage, operations accessories", type: "Page", href: "/accessories/" },
   { title: "Equipment catalogue", detail: "All product categories", type: "Page", href: "/catalog/" },
   { title: "About CasTech EQ", detail: "Virexa AI Technologies, used and refurbished equipment, direct manufacturer sourcing", type: "Page", href: "/about/" },

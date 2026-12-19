@@ -4,7 +4,7 @@ import { TableSignsView } from "@/views/SimpleViews";
 
 export const metadata = pageMeta(
   "Casino Table Limit Signs, Double-Sided",
-  "Double-sided casino table limit signs designed and assembled by CasTech EQ, with optional video. 11 to 21 inch screens or any size on request.",
+  "Double-sided casino table limit signs, our own production, with optional video. 11 to 21 inch screens or any size on request.",
   "/table-signs/",
 );
 
@@ -17,7 +17,7 @@ export default function TableSignsPage() {
         hero: {
           eyebrow: "Table signs",
           title: "Table signs for every live gaming table.",
-          lead: "Double-sided table limit signs designed and assembled by CasTech EQ. Screen sizes from 11 to 21 inches, or any other size on request, on stands designed to fit your table layout.",
+          lead: "Double-sided table limit signs, produced by CasTech EQ. Screen sizes from 11 to 21 inches, or any other size on request, on stands designed to fit your table layout.",
         },
         galleryEyebrow: "Our table signs",
         galleryTitle: "Table limit signs for live gaming tables.",
@@ -39,7 +39,7 @@ export default function TableSignsPage() {
           "title": "Built for the live gaming floor.",
           "paragraphs": [
             "A clear table sign answers the player's first question before they sit down: what are the limits here? Our double-sided table limit signs show the minimum and maximum bets for each game in large, readable type, so players choose the right table quickly and dealers spend less time explaining limits.",
-            "Every sign is designed and assembled by CasTech EQ. We select the screen, build the stand and design the layout to match your tables and your casino's look."
+            "Every sign is our own production. We select the screen, build the stand and design the layout to match your tables and your casino's look."
           ],
           "lists": [
             {

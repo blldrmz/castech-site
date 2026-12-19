@@ -96,7 +96,7 @@ export const csTableSigns: TableSignsContent = {
     eyebrow: "Stolní displeje",
     title: "Displeje pro každý živý herní stůl.",
     lead:
-      "Oboustranné displeje limitů, navržené a sestavené CasTech EQ. Obrazovky od 11 do 21 palců nebo v jakékoli jiné velikosti na vyžádání, na stojanech přizpůsobených vašemu stolu.",
+      "Oboustranné displeje limitů z vlastní výroby CasTech EQ. Obrazovky od 11 do 21 palců nebo v jakékoli jiné velikosti na vyžádání, na stojanech přizpůsobených vašemu stolu.",
   },
   galleryEyebrow: "Naše stolní displeje",
   galleryTitle: "Displeje limitů pro živé hrací stoly.",
@@ -117,7 +117,7 @@ export const csTableSigns: TableSignsContent = {
     "title": "Vytvořeno pro živé hrací stoly.",
     "paragraphs": [
       "Přehledný stolní displej odpoví hráči na první otázku ještě předtím, než si sedne: jaké jsou tu limity? Naše oboustranné displeje limitů ukazují minimální a maximální sázky pro každou hru velkým, dobře čitelným písmem. Hráči tak rychle najdou správný stůl a krupiéři nemusejí limity tolik vysvětlovat.",
-      "Každý displej navrhuje a sestavuje CasTech EQ. Vybereme obrazovku, vyrobíme stojan a navrhneme grafiku podle vašich stolů a vzhledu vašeho kasina."
+      "Každý displej je z vlastní výroby CasTech EQ. Vybereme obrazovku, vyrobíme stojan a navrhneme grafiku podle vašich stolů a vzhledu vašeho kasina."
     ],
     "lists": [
       {

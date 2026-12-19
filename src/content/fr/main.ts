@@ -86,7 +86,7 @@ export const frTableSigns: TableSignsContent = {
     eyebrow: "Écrans de table",
     title: "Des écrans pour chaque table de jeu.",
     lead:
-      "Écrans de limites de table double face, conçus et assemblés par CasTech EQ. Écrans de 11 à 21 pouces ou de toute autre taille sur demande, sur des pieds adaptés à votre table.",
+      "Écrans de limites de table double face, de production propre CasTech EQ. Écrans de 11 à 21 pouces ou de toute autre taille sur demande, sur des pieds adaptés à votre table.",
   },
   galleryEyebrow: "Nos écrans de table",
   galleryTitle: "Écrans de limites pour tables de jeu en direct.",
@@ -107,7 +107,7 @@ export const frTableSigns: TableSignsContent = {
     "title": "Conçus pour les tables de jeu en direct.",
     "paragraphs": [
       "Un écran de table clair répond à la première question du joueur avant même qu’il s’assoie : quelles sont les limites ici ? Nos écrans de limites double face affichent les mises minimales et maximales de chaque jeu en grands caractères lisibles. Les joueurs trouvent ainsi rapidement la bonne table, et les croupiers ont moins de limites à expliquer.",
-      "Chaque écran est conçu et assemblé par CasTech EQ. Nous choisissons l’écran, fabriquons le pied et créons la mise en page selon vos tables et l’identité de votre casino."
+      "Chaque écran est une production propre de CasTech EQ. Nous choisissons l’écran, fabriquons le pied et créons la mise en page selon vos tables et l’identité de votre casino."
     ],
     "lists": [
       {

@@ -86,7 +86,7 @@ export const deTableSigns: TableSignsContent = {
     eyebrow: "Tischanzeigen",
     title: "Tischanzeigen für jeden Live-Spieltisch.",
     lead:
-      "Doppelseitige Limitanzeigen, entwickelt und montiert von CasTech EQ. Bildschirmgrößen von 11 bis 21 Zoll oder jede andere Größe auf Anfrage, auf Ständern passend zu Ihrem Tischlayout.",
+      "Doppelseitige Limitanzeigen aus eigener Produktion von CasTech EQ. Bildschirmgrößen von 11 bis 21 Zoll oder jede andere Größe auf Anfrage, auf Ständern passend zu Ihrem Tischlayout.",
   },
   galleryEyebrow: "Unsere Tischanzeigen",
   galleryTitle: "Limitanzeigen für Live-Spieltische.",
@@ -107,7 +107,7 @@ export const deTableSigns: TableSignsContent = {
     "title": "Gebaut für den Live-Spielbereich.",
     "paragraphs": [
       "Eine klare Tischanzeige beantwortet die erste Frage des Spielers, noch bevor er Platz nimmt: Welche Limits gelten hier? Unsere doppelseitigen Limitanzeigen zeigen die Mindest- und Höchsteinsätze für jedes Spiel in großer, gut lesbarer Schrift. So finden Spieler schnell den richtigen Tisch, und Dealer müssen Limits seltener erklären.",
-      "Jede Anzeige wird von CasTech EQ entwickelt und montiert. Wir wählen den Bildschirm aus, bauen den Ständer und gestalten das Layout passend zu Ihren Tischen und zum Erscheinungsbild Ihres Casinos."
+      "Jede Anzeige ist Eigenproduktion von CasTech EQ. Wir wählen den Bildschirm aus, bauen den Ständer und gestalten das Layout passend zu Ihren Tischen und zum Erscheinungsbild Ihres Casinos."
     ],
     "lists": [
       {
