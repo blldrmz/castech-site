@@ -4,7 +4,7 @@ import { localePath, localesFor } from "@/lib/i18n";
 export const dynamic = "force-static";
 
 const base = "https://castecheq.com";
-const paths = ["/", "/catalog/", "/live-games/", "/table-signs/", "/jackpot-screens/", "/installations/", "/slot-machines/", "/accessories/", "/about/", "/contact/", "/privacy/", "/terms/"];
+const paths = ["/", "/catalog/", "/live-games/", "/table-signs/", "/jackpot-screens/", "/installations/", "/slot-machines/", "/used-slot-machines-guide/", "/accessories/", "/about/", "/contact/", "/privacy/", "/terms/"];
 
 export default function sitemap(): MetadataRoute.Sitemap {
   return paths.flatMap((p) => {
