@@ -23,7 +23,7 @@ const organizationJsonLd = {
   email: "info@castecheq.com",
   telephone: "+420704481975",
   image: "https://castecheq.com/og-image.png",
-  sameAs: ["https://www.linkedin.com/company/castecheq", "https://www.instagram.com/castech.eq/", "https://castechled.com", "https://virexa-tech.com"],
+  sameAs: ["https://www.linkedin.com/company/castecheq", "https://www.instagram.com/castech.eq/", "https://www.facebook.com/castecheq", "https://castechled.com", "https://virexa-tech.com"],
   areaServed: ["CZ", "SK", "DE", "AT", "PL", "GE", "Europe"],
   knowsAbout: ["LED jackpot screens", "casino equipment", "slot machines", "casino gaming tables", "casino chairs"],
   identifier: "IČO 29716055",
